@@ -23,3 +23,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This planner uses supplied probe results. It does not change Git checkouts or execute a predicate.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
